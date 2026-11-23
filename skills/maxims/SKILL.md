@@ -1,9 +1,9 @@
 ---
-name: codebase-maxims
+name: maxims
 description: Apply UNIX philosophy and software engineering maxims to inspect, design, refactor, test, and maintain an existing codebase. Use when reviewing architecture, proposing simplifications, eliminating accidental complexity, designing APIs, or implementing changes.
 ---
 
-# Codebase Maxims
+# Maxims
 
 Apply the following maxims as **decision heuristics, not unquestionable laws**. Optimize for correctness, simplicity, clarity, composability, maintainability, and the codebase's actual requirements. Preserve its working behavior unless a change is explicitly requested.
 

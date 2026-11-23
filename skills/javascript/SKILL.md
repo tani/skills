@@ -1,9 +1,9 @@
 ---
-name: javascript-authoring
+name: javascript
 description: Write, review, refactor, and test modern JavaScript using ES2026, native ESM, strict JSDoc type checking, Node.js 26 built-ins, and node:test. Use whenever authoring JavaScript unless project requirements explicitly override these conventions.
 ---
 
-# JavaScript Authoring
+# JavaScript
 
 ## Core principles
 

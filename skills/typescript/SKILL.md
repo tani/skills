@@ -1,9 +1,9 @@
 ---
-name: typescript-authoring
+name: typescript
 description: Write, review, refactor, and test TypeScript with strict compiler checks, runtime input validation, and native ESM. Use when authoring TypeScript source or configuring its type checking, execution, or build.
 ---
 
-# TypeScript Authoring
+# TypeScript
 
 ## Core principles
 

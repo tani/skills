@@ -1,9 +1,9 @@
 ---
-name: git-commit
+name: commit
 description: Prepare and create local Git commits using Conventional Commits 1.0.0. Use when asked to commit changes, split a working tree into logical commits, or prepare a commit message and staging plan.
 ---
 
-# Git Commit
+# Commit
 
 ## Inspect the scope
 
