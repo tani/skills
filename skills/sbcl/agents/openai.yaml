@@ -1,0 +1,4 @@
+interface:
+  display_name: "SBCL"
+  short_description: "Develop, profile, and optimize SBCL Common Lisp"
+  default_prompt: "Use $sbcl to develop and verify SBCL Common Lisp code."
